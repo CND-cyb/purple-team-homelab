@@ -3,7 +3,7 @@
 Security measures applied to the firewall (opn01), with the date.
 
 | Measure | Date |
-| --- | --- | --- |
+| --- | --- |
 | System updated to the latest release | 2026-12-03 |
 | Hardware offloading disabled (checksum, TSO, LRO), as recommended for virtual machines | 2026-12-03 |
 | QEMU guest agent installed and enabled, so Proxmox can shut the VM down cleanly | 2026-12-03 |
