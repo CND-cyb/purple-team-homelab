@@ -23,8 +23,8 @@ The main risks of the lab and their mitigations are listed in [docs/architecture
 
 | Phase | Goal | Status |
 | --- | --- | --- |
-| 0. Scoping | Architecture, first ADR, risk register | 🟡 In progress |
-| 1. Foundations | Proxmox, OPNsense, VLANs, VPN | ⚪ Planned |
+| 0. Scoping | Architecture, first ADR, risk register | 🟢 Completed |
+| 1. Foundations | Proxmox, OPNsense, VLANs, VPN | 🟡 In progress |
 | 2. Services | Reverse proxy, SSO, password vault, backups | ⚪ Planned |
 | 3. Automation | Ansible, OpenTofu, hardening | ⚪ Planned |
 | 4. Detection | SIEM, Sysmon, Suricata, Sigma rules | ⚪ Planned |
